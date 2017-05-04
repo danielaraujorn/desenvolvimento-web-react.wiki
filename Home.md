@@ -12,9 +12,11 @@ IndexRoute: para definir uma sub-rota padrão para aquela rota.
 
 ``` jsx
 <Router history={hashHistory}>
-  <IndexRoute component={ListaTweets} />
-  <Route path="/novo" component={FormTweet} />  
-  <Redirect from='*' to='/' />
+  <Route path="/">
+    <IndexRoute component={Feed} />
+    <Route path="novo" component={Form} />
+  </Route>
+  <Redirect from="*" to="/" />
   /*isso vai redirecionar qualquer tentativa de acessar uma rota que não existe, e irá mandar para a rota padrão “/”  */
 </Router>
 ```
