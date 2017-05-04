@@ -1,4 +1,5 @@
-npm i --save material-ui react-tap-event-plugin
+***
+**npm i --save material-ui react-tap-event-plugin**
 ***
 * O material-ui pede para usar o react-tap-event-plugin e instanciar o injectTapEventPlugin, que serve como uma alternativa para substituir o onClick com o toque em telas touch, ele introduz a função onTouchTap(segue um exemplo).   
 * Também é necessário usar a tag <MuiThemeProvider> para injetar o tema do material design nos componentes do material-ui, [nesse link](http://www.material-ui.com/#/customization/themes) ensina a editar esse tema.
